@@ -1,4 +1,5 @@
 GestioneBanca
+
 Descrizione
 Questo progetto simula una piccola banca con due conti correnti condivisi da più correntisti. Ogni correntista
 è un thread e svolge cinque operazioni scelte casualmente tra deposito e prelievo. Anche la somma viene scelta 
